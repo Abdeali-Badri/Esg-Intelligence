@@ -9,6 +9,8 @@ An agentic AI system that autonomously researches, analyses, and reports on the 
 ![ESG](https://img.shields.io/badge/Domain-ESG%20Intelligence-2ECC71?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
+# Demo :-
+https://www.youtube.com/watch?v=TqhGxnmaNI8
 
 # Overview :-
 ESG Intelligence is an agentic AI application that performs automated ESG (Environmental, Social, and Governance) research and analysis on companies. Rather than relying on a single LLM call, the system uses a graph-based multi-step agent pipeline (LangGraph) where each node in the graph handles a specific task — data retrieval, analysis, scoring, and report generation.
